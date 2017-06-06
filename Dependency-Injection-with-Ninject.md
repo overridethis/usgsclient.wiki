@@ -30,9 +30,9 @@ namespace SampleApp
             {
                 Id = feature.Id,
                 Description = feature.Properties["place"].ToString(),
-				Magnitude = double.Parse(feature.Properties["mag"].ToString()),
+		Magnitude = double.Parse(feature.Properties["mag"].ToString()),
                 Longitude = ((Point)feature.Geometry).Coordinates.Longitude,
-				Latitude = ((Point)feature.Geometry).Coordinates.Latitude
+		Latitude = ((Point)feature.Geometry).Coordinates.Latitude
             };
         }
     }
