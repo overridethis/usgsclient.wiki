@@ -8,7 +8,7 @@ Install-Package GeoJSON.Net -version 1.0.60-alpha
 Install-Package UsgsClient
 Install-Package ConsolesTable
 ```
-3. Add the following class to be used as a data model for the incoming data from Usgs.
+3. Add the following class `QuakeModel.cs` to be used as a data model for the incoming data from Usgs.
 ```
 namespace SampleApp 
 {
